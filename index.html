@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>PBG MASTER KEYGEN (5 IN 1) — Phương Bg</title>
+  <style>
+    :root {
+      --bg: #0F172A;
+      --bg-dark: #0B1120;
+      --card: #1E293B;
+      --border: #334155;
+      --blue: #0284C7;
+      --blue-hover: #0369A1;
+      --cyan: #38BDF8;
+      --green: #059669;
+      --green-text: #34D399;
+      --yellow: #FDE047;
+      --red: #B91C1C;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); min-height: 100vh; padding-bottom: 28px; }
+    header {
+      background: var(--bg-dark);
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 { font-size: 15px; color: var(--cyan); font-weight: 700; letter-spacing: 0.3px; }
+    .badge-author {
+      background: #172554;
+      color: #7DD3FC;
+      border: 1px solid #1D4ED8;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
+    .quick-bar {
+      background: #172554;
+      border: 1px solid #1D4ED8;
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .trial-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .trial-label { color: #93C5FD; font-size: 12px; font-weight: 700; }
+    .trial-code {
+      background: var(--bg-dark);
+      color: var(--yellow);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-family: Consolas, monospace;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .row-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    label { font-size: 12px; font-weight: 700; color: #CBD5E1; display: block; margin-bottom: 4px; }
+    select, input {
+      background: var(--bg-dark);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 14px;
+      outline: none;
+      width: 100%;
+    }
+    select:focus, input:focus { border-color: var(--cyan); }
+    .detected-pill {
+      background: var(--bg-dark);
+      color: var(--yellow);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .mono-input { font-family: Consolas, monospace; font-weight: 700; color: var(--cyan); font-size: 15px; }
+    .mono-key { font-family: Consolas, monospace; font-weight: 700; color: var(--green-text); font-size: 15px; }
+    .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    button {
+      border: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      color: #fff;
+      transition: opacity 0.15s;
+    }
+    button:active { opacity: 0.8; }
+    .btn-blue { background: var(--blue); flex: 1; }
+    .btn-green { background: var(--green); flex: 1; }
+    .btn-gray { background: #334155; }
+    .btn-red { background: var(--red); padding: 6px 10px; font-size: 12px; }
+    .btn-sm { padding: 6px 10px; font-size: 12px; }
+    .yx-box {
+      background: #0B1120;
+      border: 1px dashed #475569;
+      border-radius: 8px;
+      padding: 10px;
+      display: none;
+    }
+    .yx-box.show { display: block; }
+    .hist-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .hist-title { color: #FBBF24; font-size: 13px; font-weight: 700; }
+    .hist-filters { display: flex; gap: 8px; width: 100%; }
+    .hist-list { display: flex; flex-direction: column; gap: 8px; max-height: 360px; overflow-y: auto; }
+    .hist-item {
+      background: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .hist-item-top { display: flex; justify-content: space-between; align-items: center; font-size: 12px; }
+    .hist-app { color: var(--cyan); font-weight: 700; }
+    .hist-time { color: var(--muted); font-size: 11px; }
+    .hist-mid { font-family: Consolas, monospace; font-size: 12px; color: #CBD5E1; word-break: break-all; }
+    .hist-key { font-family: Consolas, monospace; font-size: 13px; color: var(--green-text); font-weight: 700; word-break: break-all; }
+    .hist-actions { display: flex; gap: 6px; justify-content: flex-end; margin-top: 2px; }
+    .toast {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #064E3B;
+      color: #A7F3D0;
+      border: 1px solid #059669;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      z-index: 99;
+      max-width: 92vw;
+      text-align: center;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PBG MASTER KEYGEN (5 IN 1)</h1>
+    <span class="badge-author">Phương Bg | 0931520654</span>
+  </header>
+
+  <div class="container">
+    <!-- Quick Trial -->
+    <div class="quick-bar">
+      <div class="trial-group">
+        <span class="trial-label">Trial Mold 7 ngày:</span>
+        <span class="trial-code" id="trialCode">TRIAL-PBG-7DAY</span>
+        <button class="btn-gray btn-sm" onclick="copyText('TRIAL-PBG-7DAY', 'Đã copy mã dùng thử Mold 7 ngày!')">Copy Trial</button>
+      </div>
+    </div>
+
+    <!-- Main Generator Card -->
+    <div class="card">
+      <div>
+        <label for="appSelect">Phần mềm:</label>
+        <div class="row-top">
+          <select id="appSelect" style="flex:1; min-width: 190px;" onchange="onInputChanged()">
+            <option value="AUTO">Tự động nhận diện</option>
+            <option value="NX VN Studio (3D)">NX VN Studio (3D)</option>
+            <option value="YanxiuVN (AutoCAD 2D)">YanxiuVN (AutoCAD 2D)</option>
+            <option value="Mold Design Calculator">Mold Design Calculator</option>
+            <option value="App Dịch Nhanh">App Dịch Nhanh</option>
+            <option value="QuickCAM">QuickCAM</option>
+          </select>
+          <span class="detected-pill" id="detectedBadge">Chưa nhận diện</span>
+        </div>
+      </div>
+
+      <!-- Khóa bí mật YanxiuVN (lưu cục bộ trên trình duyệt điện thoại) -->
+      <div class="yx-box" id="yxSecretBox">
+        <label for="yxSecretInput" style="color:#FBBF24;">Khóa bí mật YanxiuVN (từ file yx_license.py - lưu riêng trên máy này):</label>
+        <input type="password" id="yxSecretInput" placeholder="Dán secret key của yx_license.py vào đây (1 lần duy nhất)..." oninput="saveYxSecret()" />
+      </div>
+
+      <div>
+        <label for="midInput">1. Nhập hoặc dán Mã Máy / UUID (tự lọc nếu dán nguyên tin nhắn Zalo):</label>
+        <input type="text" id="midInput" class="mono-input" placeholder="Dán mã máy hoặc tin nhắn Zalo..." oninput="onInputChanged()" />
+        <div class="btn-row" style="margin-top:8px;">
+          <button class="btn-blue" onclick="pasteAndGen()">📋 Dán &amp; Tạo</button>
+          <button class="btn-gray" onclick="clearInputs()">Xóa</button>
+        </div>
+      </div>
+
+      <div>
+        <label for="keyOutput">2. Key Kích Hoạt tương ứng:</label>
+        <input type="text" id="keyOutput" class="mono-key" readonly placeholder="Key kích hoạt sẽ hiện ở đây..." />
+        <div class="btn-row" style="margin-top:8px;">
+          <button class="btn-green" onclick="copyKeyOnly()">Copy Key</button>
+          <button class="btn-blue" onclick="copyZaloMessage()">💬 Copy Tin Nhắn Zalo</button>
+        </div>
+      </div>
+
+      <div>
+        <label for="clientInput">Tên khách / SĐT Zalo:</label>
+        <div class="btn-row">
+          <input type="text" id="clientInput" style="flex:1;" placeholder="VD: Anh Nam - 098xxx..." />
+          <button class="btn-gray" onclick="saveToHistory()">+ Lưu sổ</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Customer History Card -->
+    <div class="card">
+      <div class="hist-header">
+        <span class="hist-title">SỔ KHÁCH HÀNG (LƯU TRÊN TRÌNH DUYỆT)</span>
+        <button class="btn-gray btn-sm" onclick="exportHistoryJson()">Xuất JSON</button>
+      </div>
+      <div class="hist-filters">
+        <select id="filterApp" style="flex:1;" onchange="renderHistory()">
+          <option value="ALL">Tất cả phần mềm</option>
+          <option value="NX VN Studio (3D)">NX VN Studio (3D)</option>
+          <option value="YanxiuVN (AutoCAD 2D)">YanxiuVN (AutoCAD 2D)</option>
+          <option value="Mold Design Calculator">Mold Design Calculator</option>
+          <option value="App Dịch Nhanh">App Dịch Nhanh</option>
+          <option value="QuickCAM">QuickCAM</option>
+        </select>
+        <input type="text" id="searchInput" style="flex:1;" placeholder="Tìm tên, mã, key..." oninput="renderHistory()" />
+      </div>
+      <div class="hist-list" id="histList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const AUTHOR_NAME = "Phương Bg";
+    const QUICKCAM_SALT = "ZALO_0931520654_SECURE";
+    const NX_APP_ID = "NX_VN_STUDIO_3D_PRO";
+    const NX_KEY_SECRET = "NXVN#3D_MOLD_2026!PhuongBg@SiemensNX_KeyOnly_94F7";
+    const MOLD_SALT = "PhuongBg_MoldLicense_2026_Salt!@#";
+    const DICH_NHANH_SALT = "PHUONG_BG_CAD_MOLD_2026";
+
+    const STORAGE_HISTORY = "pbg_master_licenses_v1";
+    const STORAGE_YX_SECRET = "pbg_yx_secret_v1";
+
+    let currentDetectedApp = null;
+    let currentCleanId = "";
+
+    // Khởi tạo
+    window.addEventListener("DOMContentLoaded", () => {
+      const savedYx = localStorage.getItem(STORAGE_YX_SECRET) || "";
+      document.getElementById("yxSecretInput").value = savedYx;
+      renderHistory();
+    });
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
+    }
+
+    async function copyText(text, successMsg) {
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg || "Đã sao chép!");
+      } catch (e) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(successMsg || "Đã sao chép!");
+      }
+    }
+
+    // Web Crypto helpers (SHA-256 & HMAC-SHA256 chuẩn khớp 100% Python hashlib/hmac)
+    async function sha256Hex(str) {
+      const buf = new TextEncoder().encode(str);
+      const hash = await crypto.subtle.digest("SHA-256", buf);
+      return Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, "0")).join("").toUpperCase();
+    }
+
+    async function hmacSha256Hex(secretStr, msgStr) {
+      const enc = new TextEncoder();
+      const key = await crypto.subtle.importKey(
+        "raw",
+        enc.encode(secretStr),
+        { name: "HMAC", hash: "SHA-256" },
+        false,
+        ["sign"]
+      );
+      const sig = await crypto.subtle.sign("HMAC", key, enc.encode(msgStr));
+      return Array.from(new Uint8Array(sig)).map(b => b.toString(16).padStart(2, "0")).join("").toUpperCase();
+    }
+
+    // Thuật toán từng phần mềm
+    async function genQuickcamKey(uid) {
+      const clean = uid.trim();
+      if (!clean) throw new Error("Vui lòng nhập UUID QuickCAM.");
+      return await sha256Hex(clean + QUICKCAM_SALT);
+    }
+
+    async function genNxKey(machineId) {
+      const mid = machineId.toUpperCase().replace(/[^0-9A-Z-]/g, "").trim();
+      if (!mid.startsWith("NX-") || mid.length < 10) {
+        throw new Error("Mã NX phải bắt đầu bằng 'NX-'");
+      }
+      const mac = await hmacSha256Hex(NX_KEY_SECRET, `${NX_APP_ID}|${mid}`);
+      return `NX-${mac.slice(0,4)}-${mac.slice(4,8)}-${mac.slice(8,12)}-${mac.slice(12,16)}`;
+    }
+
+    async function genMoldKey(machineId) {
+      const clean = machineId.trim().toUpperCase();
+      if (!clean) throw new Error("Vui lòng nhập Machine ID Mold.");
+      const sig = await hmacSha256Hex(MOLD_SALT, clean);
+      return "MOLD-" + [sig.slice(0,5), sig.slice(5,10), sig.slice(10,15), sig.slice(15,20)].join("-");
+    }
+
+    async function genDichNhanhKey(machineId) {
+      const clean = machineId.replace(/[^0-9A-Za-z]/g, "").trim().toUpperCase();
+      if (!clean) throw new Error("Vui lòng nhập Mã Máy App Dịch Nhanh.");
+      const h = await sha256Hex(clean + DICH_NHANH_SALT);
+      return h.slice(0, 16);
+    }
+
+    async function genYanxiuKey(machineId) {
+      const clean = machineId.toUpperCase().replace(/[^0-9A-Z-]/g, "").trim();
+      if (!clean.startsWith("YX-") || clean.length !== 17) {
+        throw new Error("Mã YanxiuVN phải có dạng YX-XXXX-XXXX-XXXX");
+      }
+      const secret = (document.getElementById("yxSecretInput").value || "").trim();
+      if (!secret) {
+        throw new Error("Nhập secret key của yx_license.py ở ô phía trên.");
+      }
+      const mac = await hmacSha256Hex(secret, clean);
+      return `YX-${mac.slice(0,4)}-${mac.slice(4,8)}-${mac.slice(8,12)}-${mac.slice(12,16)}`;
+    }
+
+    function extractIdAndDetectApp(rawText) {
+      const txt = String(rawText || "").trim();
+      if (!txt) return { id: "", app: null };
+      const up = txt.toUpperCase();
+
+      const mNx = up.match(/(NX-[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4})/);
+      if (mNx) return { id: mNx[1], app: "NX VN Studio (3D)" };
+
+      const mYx = up.match(/(YX-[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4})/);
+      if (mYx) return { id: mYx[1], app: "YanxiuVN (AutoCAD 2D)" };
+
+      const mUuid = txt.match(/([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})/);
+      if (mUuid) return { id: mUuid[1], app: "QuickCAM" };
+
+      const m16 = up.match(/([0-9A-F]{16})/);
+      if (m16) return { id: m16[1], app: "Mold Design Calculator" };
+
+      const m12 = up.match(/([0-9A-F]{12})/);
+      if (m12) return { id: m12[1], app: "App Dịch Nhanh" };
+
+      const mFallback = up.match(/([0-9A-Z]{8,20})/);
+      if (mFallback) return { id: mFallback[1], app: null };
+
+      return { id: txt, app: null };
+    }
+
+    function saveYxSecret() {
+      localStorage.setItem(STORAGE_YX_SECRET, document.getElementById("yxSecretInput").value.trim());
+      onInputChanged();
+    }
+
+    async function onInputChanged() {
+      const raw = document.getElementById("midInput").value.trim();
+      const choice = document.getElementById("appSelect").value;
+      const badge = document.getElementById("detectedBadge");
+      const keyOut = document.getElementById("keyOutput");
+      const yxBox = document.getElementById("yxSecretBox");
+
+      if (!raw) {
+        currentDetectedApp = null;
+        currentCleanId = "";
+        keyOut.value = "";
+        badge.textContent = "Chưa nhận diện";
+        yxBox.classList.toggle("show", choice === "YanxiuVN (AutoCAD 2D)");
+        return;
+      }
+
+      const { id, app } = extractIdAndDetectApp(raw);
+      const targetApp = choice === "AUTO" ? app : choice;
+      currentDetectedApp = targetApp;
+      currentCleanId = id;
+
+      yxBox.classList.toggle("show", targetApp === "YanxiuVN (AutoCAD 2D)");
+
+      if (!targetApp) {
+        keyOut.value = "";
+        badge.textContent = "Không rõ định dạng (chọn thủ công)";
+        return;
+      }
+
+      badge.textContent = targetApp;
+      try {
+        let key = "";
+        if (targetApp === "NX VN Studio (3D)") key = await genNxKey(id);
+        else if (targetApp === "Mold Design Calculator") key = await genMoldKey(id);
+        else if (targetApp === "App Dịch Nhanh") key = await genDichNhanhKey(id);
+        else if (targetApp === "QuickCAM") key = await genQuickcamKey(id);
+        else if (targetApp === "YanxiuVN (AutoCAD 2D)") key = await genYanxiuKey(id);
+        keyOut.value = key;
+      } catch (err) {
+        keyOut.value = "";
+        showToast(err.message);
+      }
+    }
+
+    async function pasteAndGen() {
+      try {
+        const clip = (await navigator.clipboard.readText()).trim();
+        if (!clip) return showToast("Clipboard trống!");
+        const { id, app } = extractIdAndDetectApp(clip);
+        document.getElementById("midInput").value = id;
+        if (app && document.getElementById("appSelect").value !== "AUTO") {
+          document.getElementById("appSelect").value = "AUTO";
+        }
+        await onInputChanged();
+        const key = document.getElementById("keyOutput").value.trim();
+        if (key) {
+          await copyText(key, `[${currentDetectedApp}] Đã lọc ID & copy Key!`);
+        }
+      } catch (e) {
+        showToast("Trình duyệt chặn đọc clipboard tự động, hãy dán thủ công vào ô.");
+      }
+    }
+
+    function clearInputs() {
+      document.getElementById("midInput").value = "";
+      document.getElementById("keyOutput").value = "";
+      document.getElementById("clientInput").value = "";
+      document.getElementById("appSelect").value = "AUTO";
+      onInputChanged();
+      showToast("Đã làm mới.");
+    }
+
+    function copyKeyOnly() {
+      const key = document.getElementById("keyOutput").value.trim();
+      if (!key) return showToast("Chưa có Key hợp lệ!");
+      copyText(key, `Đã copy Key (${currentDetectedApp})!`);
+    }
+
+    function copyZaloMessage() {
+      const key = document.getElementById("keyOutput").value.trim();
+      if (!currentDetectedApp || !currentCleanId || !key) {
+        return showToast("Vui lòng nhập Mã Máy hợp lệ trước!");
+      }
+      let guide = "Hướng dẫn: Mở phần mềm -> vào mục Kích hoạt bản quyền -> dán Key trên vào để mở khóa vĩnh viễn.";
+      if (currentDetectedApp === "Mold Design Calculator") {
+        guide = "Hướng dẫn: Mở phần mềm -> bấm nút 'Mở khóa / Bản quyền' trên thanh công cụ -> dán Key trên vào và bấm 'Kích hoạt ngay'.";
+      } else if (currentDetectedApp === "App Dịch Nhanh") {
+        guide = "Hướng dẫn: Mở phần mềm -> bấm nút [👑 Key] -> dán mã trên vào và bấm [Kích hoạt ngay] là xong nhé!";
+      }
+      const msg =
+        `Gửi bạn mã kích hoạt BẢN QUYỀN VĨNH VIỄN phần mềm ${currentDetectedApp} (${AUTHOR_NAME}):
+` +
+        `• Mã máy: ${currentCleanId}
+` +
+        `• Key kích hoạt: ${key}
+
+` +
+        `${guide} Cảm ơn bạn đã ủng hộ!`;
+      copyText(msg, `Đã copy tin nhắn Zalo cho ${currentDetectedApp}!`);
+    }
+
+    // Sổ khách hàng (localStorage)
+    function loadHistory() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_HISTORY) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function saveHistory(list) {
+      localStorage.setItem(STORAGE_HISTORY, JSON.stringify(list));
+    }
+
+    function saveToHistory() {
+      const key = document.getElementById("keyOutput").value.trim();
+      if (!currentDetectedApp || !currentCleanId || !key) {
+        return showToast("Cần tạo Key hợp lệ trước khi lưu!");
+      }
+      const client = document.getElementById("clientInput").value.trim() || "Khách lẻ";
+      const now = new Date();
+      const pad = n => String(n).padStart(2, "0");
+      const timeStr = `${pad(now.getDate())}/${pad(now.getMonth()+1)}/${now.getFullYear()} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+
+      const list = loadHistory();
+      list.unshift({ time: timeStr, app: currentDetectedApp, client, mid: currentCleanId, key });
+      saveHistory(list);
+      renderHistory();
+      showToast(`Đã lưu [${currentDetectedApp}] cho '${client}'.`);
+    }
+
+    function renderHistory() {
+      const list = loadHistory();
+      const fApp = document.getElementById("filterApp").value;
+      const kw = document.getElementById("searchInput").value.trim().toLowerCase();
+      const container = document.getElementById("histList");
+      container.innerHTML = "";
+
+      list.forEach((item, idx) => {
+        if (fApp !== "ALL" && item.app !== fApp) return;
+        const hay = `${item.app} ${item.client} ${item.mid} ${item.key}`.toLowerCase();
+        if (kw && !hay.includes(kw)) return;
+
+        const div = document.createElement("div");
+        div.className = "hist-item";
+        div.innerHTML = `
+          <div class="hist-item-top">
+            <span class="hist-app">${escapeHtml(item.app)} • ${escapeHtml(item.client)}</span>
+            <span class="hist-time">${escapeHtml(item.time)}</span>
+          </div>
+          <div class="hist-mid">ID: ${escapeHtml(item.mid)}</div>
+          <div class="hist-key">${escapeHtml(item.key)}</div>
+          <div class="hist-actions">
+            <button class="btn-gray btn-sm" onclick="copyText('${escapeAttr(item.key)}', 'Đã copy Key!')">Copy Key</button>
+            <button class="btn-red" onclick="deleteHistory(${idx})">Xóa</button>
+          </div>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function deleteHistory(idx) {
+      const list = loadHistory();
+      list.splice(idx, 1);
+      saveHistory(list);
+      renderHistory();
+      showToast("Đã xóa 1 dòng.");
+    }
+
+    function exportHistoryJson() {
+      const data = localStorage.getItem(STORAGE_HISTORY) || "[]";
+      const blob = new Blob([data], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "pbg_master_licenses.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function escapeHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    }
+    function escapeAttr(s) {
+      return String(s || "").replace(/'/g, "\'");
+    }
+  </script>
+</body>
+</html>
